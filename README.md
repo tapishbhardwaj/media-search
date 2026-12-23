@@ -1,16 +1,82 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-Currently, two official plugins are available:
+# Media Search
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A React-based media search application that lets users discover photos, videos, and GIFs using different APIs.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Search media using keywords.
+- Browse photos, videos, and GIFs.
+- Fetch photos from Unsplash.
+- Fetch videos from Pixabay.
+- Fetch GIFs from GIPHY.
+- Save photos and GIFs to a personal collection.
+- Remove individual items or clear the entire collection.
+- Persist saved items using Local Storage.
+- Loading states and toast notifications.
 
-## Expanding the Oxlint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React.js
+- Redux Toolkit
+- React Router
+- Tailwind CSS
+- Axios
+- React Toastify
+- Vite
+
+## APIs Used
+
+- Unsplash API
+- Pixabay API
+- GIPHY API
+
+## Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/tapishbhardwaj/media-search.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd media-search
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Create a `.env` file in the root folder and add your API keys:
+
+   ```env
+   VITE_UNSPLASH_KEY=your_unsplash_api_key
+   VITE_PIXABAY_KEY=your_pixabay_api_key
+   VITE_GIPHY_KEY=your_giphy_api_key
+   ```
+
+5. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## Build
+
+To create a production build:
+
+```bash
+npm run build
+```
+
+## Author
+
+**Tapish Bhardwaj**
+
+- GitHub: https://github.com/tapishbhardwaj
+
