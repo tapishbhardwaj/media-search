@@ -4,6 +4,10 @@
 
 A React-based media search application that lets users discover photos, videos, and GIFs using different APIs.
 
+## Live Demo
+
+**[View Live Project](https://tapishbhardwaj.github.io/media-search/)**
+
 ## Features
 
 - Search media using keywords.
