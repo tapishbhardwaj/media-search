@@ -14,19 +14,19 @@ const HomePage = () => {
           {/* Decorative ambient background */}
           <div className="hero-grid-pattern pointer-events-none absolute inset-0" aria-hidden="true" />
           <div
-            className="pointer-events-none absolute left-1/2 top-1/3 h-[420px] w-[720px] max-w-[95vw] -translate-x-1/2 -translate-y-1/2 rounded-full bg-purple-600/[0.13] blur-[110px]"
+            className="pointer-events-none absolute left-1/2 top-1/3 h-[420px] w-[720px] max-w-[95vw] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#008cff]/[0.14] blur-[110px]"
             aria-hidden="true"
           />
 
           <div className="animate-fade-up relative z-10 flex w-full max-w-4xl flex-col items-center text-center">
-            <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-purple-400/25 bg-purple-500/10 px-4 py-1.5 text-xs font-medium tracking-wide text-purple-200 backdrop-blur-md sm:text-sm">
-              <span className="h-1.5 w-1.5 rounded-full bg-purple-400 shadow-[0_0_8px_rgba(192,132,252,0.9)]" />
+            <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#7a4b30]/50 bg-[#1e130d]/80 px-4 py-1.5 text-xs font-medium tracking-wide text-sky-100 backdrop-blur-md sm:text-sm">
+              <span className="h-1.5 w-1.5 rounded-full bg-sky-400 shadow-[0_0_10px_rgba(56,189,248,0.95)]" />
               Photos, Videos &amp; GIFs in one place
             </span>
 
             <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl md:text-6xl lg:text-[64px] lg:leading-[1.08]">
               Discover{' '}
-              <span className="bg-gradient-to-r from-violet-300 via-purple-400 to-fuchsia-300 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-cyan-200 via-sky-400 to-blue-500 bg-clip-text text-transparent">
                 stunning media
               </span>
               <br className="hidden sm:inline" /> effortlessly
@@ -45,13 +45,13 @@ const HomePage = () => {
               <Tab />
             </div>
 
-            <div className="mt-12 flex flex-col items-center gap-2 text-xs font-medium uppercase tracking-[0.14em] text-zinc-500 sm:flex-row sm:gap-5">
+            <div className="mt-12 flex flex-col items-center gap-2 text-xs font-medium uppercase tracking-[0.14em] text-[#9b7457] sm:flex-row sm:gap-5">
               <span>Powered by</span>
-              <div className="flex items-center gap-4 text-zinc-400">
+              <div className="flex items-center gap-4 text-[#d1ab8f]">
                 <span>Unsplash</span>
-                <span className="h-1 w-1 rounded-full bg-zinc-700" aria-hidden="true" />
+                <span className="h-1 w-1 rounded-full bg-[#6e4229]" aria-hidden="true" />
                 <span>Pixabay</span>
-                <span className="h-1 w-1 rounded-full bg-zinc-700" aria-hidden="true" />
+                <span className="h-1 w-1 rounded-full bg-[#6e4229]" aria-hidden="true" />
                 <span>GIPHY</span>
               </div>
             </div>
@@ -60,7 +60,7 @@ const HomePage = () => {
       ) : (
         <div className="mx-auto w-full max-w-[1440px] px-4 pb-16 pt-6 sm:px-6 sm:pt-8 lg:px-10">
           {/* Compact Search Header */}
-          <div className="animate-fade-in mb-6 flex flex-col gap-5 border-b border-white/[0.07] pb-6">
+          <div className="animate-fade-in mb-6 flex flex-col gap-5 border-b border-[#5e3822]/35 pb-6">
             <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
               <div className="w-full lg:max-w-xl">
                 <SearchBar compact />
@@ -71,7 +71,7 @@ const HomePage = () => {
             <div className="flex flex-wrap items-baseline gap-2">
               <h2 className="text-xl font-semibold tracking-tight text-white sm:text-2xl">
                 Results for{' '}
-                <span className="bg-gradient-to-r from-violet-300 to-purple-400 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-cyan-200 via-sky-400 to-blue-500 bg-clip-text text-transparent">
                   &ldquo;{query}&rdquo;
                 </span>
               </h2>

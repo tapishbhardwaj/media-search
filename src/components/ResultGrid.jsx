@@ -104,7 +104,7 @@ const ResultGrid = () => {
                 {Array.from({ length: 8 }).map((_, idx) => (
                   <div
                     key={idx}
-                    className="overflow-hidden rounded-2xl border border-white/[0.06] bg-[#14141d]"
+                    className="overflow-hidden rounded-2xl border border-[#5e3822]/30 bg-[#0f1014]"
                   >
                     <div className="skeleton-shimmer aspect-video w-full" />
                     <div className="flex items-center justify-between px-4 py-3.5">
@@ -122,7 +122,7 @@ const ResultGrid = () => {
               {masonrySkeletonHeights.map((heightClass, idx) => (
                 <div
                   key={idx}
-                  className={`skeleton-shimmer mb-5 break-inside-avoid rounded-2xl border border-white/[0.06] bg-[#14141d] ${heightClass}`}
+                  className={`skeleton-shimmer mb-5 break-inside-avoid rounded-2xl border border-[#5e3822]/30 bg-[#0f1014] ${heightClass}`}
                 />
               ))}
             </div>
@@ -131,8 +131,8 @@ const ResultGrid = () => {
 
         if(results.length === 0) {
           return (
-            <div className="animate-fade-up mx-auto my-12 flex max-w-lg flex-col items-center rounded-2xl border border-white/[0.08] bg-[#12121a]/80 px-6 py-14 text-center backdrop-blur-md">
-              <span className="mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-purple-500/10 text-purple-300 ring-1 ring-purple-400/20">
+            <div className="animate-fade-up mx-auto my-12 flex max-w-lg flex-col items-center rounded-2xl border border-[#5e3822]/40 bg-[#120d0a]/85 px-6 py-14 text-center backdrop-blur-md">
+              <span className="mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-[#0099ff]/12 text-sky-300 ring-1 ring-sky-400/30 shadow-[0_0_28px_-8px_rgba(0,153,255,0.45)]">
                 <svg
                   className="h-8 w-8"
                   viewBox="0 0 24 24"
@@ -164,7 +164,7 @@ const ResultGrid = () => {
       <div className="mb-5 flex items-center justify-between text-xs font-medium text-zinc-400 sm:text-sm">
         <span>
           {results.length} {results.length === 1 ? 'result' : 'results'} in{' '}
-          <span className="capitalize text-purple-300">
+          <span className="capitalize text-sky-300">
             {activeTab === 'gif' ? 'GIFs' : activeTab}
           </span>
         </span>

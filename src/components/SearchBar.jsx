@@ -19,13 +19,13 @@ const SearchBar = ({ compact = false }) => {
                 onSubmit={(e) => {
                     submitHandler(e)
                 }}
-                className={`group relative flex w-full items-center gap-2 rounded-2xl border border-white/[0.11] bg-[#14141f]/90 backdrop-blur-xl transition-all duration-300 focus-within:border-purple-400/60 focus-within:bg-[#161623] focus-within:shadow-[0_0_0_4px_rgba(139,92,246,0.14),0_20px_50px_-16px_rgba(124,58,237,0.35)] hover:border-white/[0.18] ${
+                className={`group relative flex w-full items-center gap-2 rounded-2xl border border-[#5e3822]/45 bg-[#0e0f13]/92 backdrop-blur-xl transition-all duration-300 focus-within:border-[#38bdf8]/70 focus-within:bg-[#10131a] focus-within:shadow-[0_0_0_4px_rgba(0,153,255,0.16),0_20px_50px_-14px_rgba(0,153,255,0.38)] hover:border-[#8c5a3c]/60 ${
                     compact
-                        ? 'p-1.5 shadow-[0_12px_32px_-12px_rgba(0,0,0,0.55)]'
-                        : 'p-2 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.75)]'
+                        ? 'p-1.5 shadow-[0_12px_32px_-12px_rgba(0,0,0,0.65)]'
+                        : 'p-2 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.82)]'
                 }`}
             >
-                <div className="pointer-events-none flex shrink-0 items-center pl-3 text-zinc-400 transition-colors duration-200 group-focus-within:text-purple-400 sm:pl-4">
+                <div className="pointer-events-none flex shrink-0 items-center pl-3 text-[#b88d6e] transition-colors duration-200 group-focus-within:text-sky-400 sm:pl-4">
                     <svg
                         className={compact ? 'h-[18px] w-[18px]' : 'h-5 w-5'}
                         viewBox="0 0 24 24"
@@ -59,7 +59,7 @@ const SearchBar = ({ compact = false }) => {
 
                 <button
                     type="submit"
-                    className={`group/btn inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-violet-600 via-purple-600 to-indigo-600 font-semibold text-white shadow-[0_8px_24px_-8px_rgba(124,58,237,0.85)] ring-1 ring-white/15 transition-all duration-200 hover:brightness-110 hover:shadow-[0_10px_28px_-6px_rgba(139,92,246,0.95)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-300 active:scale-[0.96] ${
+                    className={`group/btn inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#0066ff] via-[#0099ff] to-[#00ccff] font-semibold text-white shadow-[0_8px_26px_-6px_rgba(0,153,255,0.88)] ring-1 ring-white/20 transition-all duration-200 hover:brightness-110 hover:shadow-[0_10px_32px_-4px_rgba(0,185,255,0.95)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-200 active:scale-[0.96] ${
                         compact
                             ? 'px-4 py-2.5 text-sm sm:px-6'
                             : 'px-5 py-3 text-sm sm:px-7 sm:py-3.5 sm:text-base'

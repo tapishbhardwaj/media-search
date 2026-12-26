@@ -8,7 +8,7 @@ import { ToastContainer } from 'react-toastify';
 const App = () => {
 
   return (
-    <div className="app-backdrop relative min-h-screen w-full overflow-x-clip text-[#f4f4f8]">
+    <div className="app-backdrop relative min-h-screen w-full overflow-x-clip text-white">
       <Navbar />
       <main className="relative z-10 w-full">
         <Routes>

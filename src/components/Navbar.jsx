@@ -7,29 +7,29 @@ const Navbar = () => {
   const collectionCount = useSelector((state) => state.collection.items.length)
 
   const navLinkClass = ({ isActive }) =>
-    `group relative inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-400/70 active:scale-[0.97] ${
+    `group relative inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400/75 active:scale-[0.97] ${
       isActive
-        ? 'bg-purple-500/15 text-purple-200 border border-purple-400/30 shadow-[0_0_24px_-8px_rgba(139,92,246,0.55)]'
-        : 'text-zinc-300 border border-transparent hover:text-white hover:bg-white/[0.06]'
+        ? 'bg-[#0099ff]/15 text-sky-200 border border-[#38bdf8]/40 shadow-[0_0_24px_-6px_rgba(0,153,255,0.65)]'
+        : 'text-zinc-300 border border-transparent hover:text-white hover:bg-[#3a2419]/35 hover:border-[#6e4229]/35'
     }`
 
   const mobileNavLinkClass = ({ isActive }) =>
     `flex items-center justify-between rounded-xl px-4 py-3 text-sm font-medium transition-all duration-200 ${
       isActive
-        ? 'bg-purple-500/15 text-purple-200 border border-purple-400/30'
-        : 'text-zinc-300 border border-transparent hover:text-white hover:bg-white/[0.06]'
+        ? 'bg-[#0099ff]/15 text-sky-200 border border-[#38bdf8]/40'
+        : 'text-zinc-300 border border-transparent hover:text-white hover:bg-[#3a2419]/35'
     }`
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-white/[0.07] bg-[#0a0a10]/80 backdrop-blur-xl supports-[backdrop-filter]:bg-[#0a0a10]/70">
+    <header className="sticky top-0 z-40 w-full border-b border-[#5e3822]/35 bg-[#07080b]/82 backdrop-blur-xl supports-[backdrop-filter]:bg-[#07080b]/74">
       <div className="mx-auto flex h-[68px] max-w-[1440px] items-center justify-between px-4 sm:px-6 lg:px-10">
         {/* Brand Logo */}
         <Link
           to="/"
           onClick={() => setMenuOpen(false)}
-          className="group inline-flex items-center gap-3 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-400/70"
+          className="group inline-flex items-center gap-3 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400/75"
         >
-          <span className="relative flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-violet-500 via-purple-600 to-indigo-600 shadow-[0_6px_20px_-6px_rgba(139,92,246,0.7)] ring-1 ring-white/20 transition-transform duration-300 group-hover:scale-105">
+          <span className="relative flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-[#0066ff] via-[#0099ff] to-[#00d4ff] shadow-[0_6px_22px_-4px_rgba(0,153,255,0.85)] ring-1 ring-white/25 transition-transform duration-300 group-hover:scale-105">
             <svg
               className="h-[18px] w-[18px] text-white"
               viewBox="0 0 24 24"
@@ -47,7 +47,7 @@ const Navbar = () => {
           </span>
           <span className="font-[var(--font-display)] text-lg font-bold tracking-tight text-white">
             Media{' '}
-            <span className="bg-gradient-to-r from-violet-300 via-purple-400 to-fuchsia-300 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-cyan-200 via-sky-400 to-blue-500 bg-clip-text text-transparent">
               Search
             </span>
           </span>
@@ -87,7 +87,7 @@ const Navbar = () => {
             </svg>
             <span>Collections</span>
             {collectionCount > 0 && (
-              <span className="inline-flex min-w-[20px] items-center justify-center rounded-full bg-purple-500/25 px-1.5 py-0.5 text-[11px] font-semibold leading-none text-purple-200 ring-1 ring-purple-400/30">
+              <span className="inline-flex min-w-[20px] items-center justify-center rounded-full bg-[#0099ff]/25 px-1.5 py-0.5 text-[11px] font-semibold leading-none text-sky-200 ring-1 ring-sky-400/40">
                 {collectionCount}
               </span>
             )}
@@ -100,7 +100,7 @@ const Navbar = () => {
           onClick={() => setMenuOpen((prev) => !prev)}
           aria-expanded={menuOpen}
           aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-          className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-xl border border-white/[0.08] bg-white/[0.04] text-zinc-200 transition-colors hover:bg-white/[0.09] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-400/70 sm:hidden"
+          className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-xl border border-[#5e3822]/40 bg-[#140e0b]/80 text-zinc-100 transition-colors hover:border-sky-400/45 hover:bg-[#0099ff]/15 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400/75 sm:hidden"
         >
           {menuOpen ? (
             <svg
@@ -137,7 +137,7 @@ const Navbar = () => {
 
       {/* Mobile Navigation Drawer */}
       <div
-        className={`overflow-hidden border-t border-white/[0.06] bg-[#0c0c14]/95 backdrop-blur-xl transition-all duration-300 ease-out sm:hidden ${
+        className={`overflow-hidden border-t border-[#5e3822]/30 bg-[#0b0908]/95 backdrop-blur-xl transition-all duration-300 ease-out sm:hidden ${
           menuOpen ? 'max-h-48 opacity-100' : 'max-h-0 opacity-0 border-t-transparent pointer-events-none'
         }`}
       >
@@ -187,7 +187,7 @@ const Navbar = () => {
               Collections
             </span>
             {collectionCount > 0 && (
-              <span className="inline-flex min-w-[22px] items-center justify-center rounded-full bg-purple-500/25 px-2 py-0.5 text-xs font-semibold leading-none text-purple-200 ring-1 ring-purple-400/30">
+              <span className="inline-flex min-w-[22px] items-center justify-center rounded-full bg-[#0099ff]/25 px-2 py-0.5 text-xs font-semibold leading-none text-sky-200 ring-1 ring-sky-400/40">
                 {collectionCount}
               </span>
             )}

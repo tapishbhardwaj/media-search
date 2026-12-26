@@ -16,7 +16,7 @@ const CollectionCard = ({ item }) => {
   const label = item.title || typeLabel
 
   return (
-    <article className="group relative h-80 w-full overflow-hidden rounded-2xl border border-white/[0.08] bg-[#14141d] shadow-[0_12px_32px_-14px_rgba(0,0,0,0.75)] transition-all duration-300 hover:-translate-y-0.5 hover:border-purple-400/40 hover:shadow-[0_20px_44px_-14px_rgba(124,58,237,0.3)] sm:h-[340px]">
+    <article className="group relative h-80 w-full overflow-hidden rounded-2xl border border-[#5e3822]/35 bg-[#0f1014] shadow-[0_12px_32px_-14px_rgba(0,0,0,0.82)] transition-all duration-300 hover:-translate-y-0.5 hover:border-sky-400/50 hover:shadow-[0_20px_46px_-12px_rgba(0,153,255,0.36)] sm:h-[340px]">
       <a
         target="_blank"
         rel="noopener noreferrer"
@@ -60,7 +60,7 @@ const CollectionCard = ({ item }) => {
       </a>
 
       {/* Top Left Media Type Pill */}
-      <span className="pointer-events-none absolute left-3 top-3 z-10 inline-flex items-center rounded-full border border-white/15 bg-black/50 px-2.5 py-1 text-[11px] font-medium uppercase tracking-wider text-zinc-100 backdrop-blur-md">
+      <span className="pointer-events-none absolute left-3 top-3 z-10 inline-flex items-center rounded-full border border-[#7a4b30]/45 bg-[#18100c]/75 px-2.5 py-1 text-[11px] font-medium uppercase tracking-wider text-white backdrop-blur-md">
         {typeLabel}
       </span>
 
@@ -72,7 +72,7 @@ const CollectionCard = ({ item }) => {
           e.stopPropagation()
           removeFromCollection(item)
         }}
-        className="absolute right-3 top-3 z-20 inline-flex cursor-pointer items-center gap-1.5 rounded-xl border border-white/15 bg-[#12121a]/80 px-3 py-1.5 text-xs font-semibold text-zinc-100 shadow-lg backdrop-blur-md transition-all duration-200 hover:scale-105 hover:border-red-400/50 hover:bg-red-600/90 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-400/70 active:scale-95"
+        className="absolute right-3 top-3 z-20 inline-flex cursor-pointer items-center gap-1.5 rounded-xl border border-[#7a4b30]/50 bg-[#140e0b]/85 px-3 py-1.5 text-xs font-semibold text-white shadow-lg backdrop-blur-md transition-all duration-200 hover:scale-105 hover:border-red-400/50 hover:bg-red-600/90 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-400/70 active:scale-95"
       >
         <svg
           className="h-3.5 w-3.5"
@@ -96,7 +96,7 @@ const CollectionCard = ({ item }) => {
         <h2 className="line-clamp-2 text-sm font-semibold capitalize leading-snug text-white sm:text-base">
           {label}
         </h2>
-        <span className="mb-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-white/10 text-zinc-100 backdrop-blur-sm transition-colors group-hover:bg-purple-500/35">
+        <span className="mb-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#0099ff]/18 text-sky-100 ring-1 ring-sky-400/25 backdrop-blur-sm transition-colors group-hover:bg-[#0099ff]/35 group-hover:ring-sky-300/45">
           <svg
             className="h-3.5 w-3.5"
             viewBox="0 0 24 24"

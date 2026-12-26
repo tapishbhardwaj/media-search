@@ -70,8 +70,8 @@ const Tab = ({ compact = false }) => {
 
   return (
     <div
-      className={`inline-flex max-w-full flex-wrap items-center gap-1 rounded-2xl border border-white/[0.08] bg-[#12121b]/85 p-1.5 backdrop-blur-xl ${
-        compact ? 'w-fit' : 'justify-center shadow-[0_12px_32px_-16px_rgba(0,0,0,0.65)]'
+      className={`inline-flex max-w-full flex-wrap items-center gap-1 rounded-2xl border border-[#5e3822]/40 bg-[#120d0a]/88 p-1.5 backdrop-blur-xl ${
+        compact ? 'w-fit' : 'justify-center shadow-[0_12px_32px_-16px_rgba(0,0,0,0.75)]'
       }`}
       role="tablist"
       aria-label="Media category"
@@ -88,13 +88,13 @@ const Tab = ({ compact = false }) => {
             onClick={() => {
               dispatch(setActiveTab(elem))
             }}
-            className={`inline-flex cursor-pointer items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium capitalize transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-400/70 active:scale-[0.96] sm:px-5 ${
+            className={`inline-flex cursor-pointer items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium capitalize transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400/75 active:scale-[0.96] sm:px-5 ${
               isActive
-                ? 'bg-gradient-to-r from-violet-600 to-purple-600 text-white shadow-[0_8px_22px_-8px_rgba(139,92,246,0.9)] ring-1 ring-white/15'
-                : 'text-zinc-400 hover:bg-white/[0.06] hover:text-zinc-100'
+                ? 'bg-gradient-to-r from-[#0066ff] via-[#0099ff] to-[#00c8ff] text-white shadow-[0_8px_24px_-6px_rgba(0,153,255,0.92)] ring-1 ring-white/20'
+                : 'text-zinc-300 hover:bg-[#3a2419]/40 hover:text-white'
             }`}
           >
-            <span className={isActive ? 'text-white' : 'text-zinc-400'}>
+            <span className={isActive ? 'text-white' : 'text-[#c49a7c]'}>
               {meta.icon}
             </span>
             <span>{meta.label}</span>

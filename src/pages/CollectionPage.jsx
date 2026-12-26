@@ -15,13 +15,13 @@ const CollectionPage = () => {
   return (
     <div className="mx-auto w-full max-w-[1440px] px-4 pb-16 pt-8 sm:px-6 sm:pt-12 lg:px-10">
       {collection.length > 0 ? (
-        <div className="animate-fade-in mb-8 flex flex-col gap-5 border-b border-white/[0.07] pb-6 sm:flex-row sm:items-end sm:justify-between">
+        <div className="animate-fade-in mb-8 flex flex-col gap-5 border-b border-[#5e3822]/35 pb-6 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <div className="flex flex-wrap items-center gap-3">
               <h1 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
                 Your Collection
               </h1>
-              <span className="inline-flex items-center rounded-full border border-purple-400/25 bg-purple-500/15 px-3 py-1 text-xs font-semibold text-purple-200">
+              <span className="inline-flex items-center rounded-full border border-sky-400/35 bg-[#0099ff]/15 px-3 py-1 text-xs font-semibold text-sky-200">
                 {collection.length} {collection.length === 1 ? 'item' : 'items'}
               </span>
             </div>
@@ -57,8 +57,8 @@ const CollectionPage = () => {
           </button>
         </div>
       ) : (
-        <div className="animate-fade-up mx-auto my-12 flex max-w-lg flex-col items-center rounded-3xl border border-white/[0.08] bg-[#12121a]/80 px-6 py-16 text-center backdrop-blur-md sm:my-20 sm:px-10">
-          <div className="relative mb-6 flex h-20 w-20 items-center justify-center rounded-2xl border border-purple-400/25 bg-purple-500/10 text-purple-300 shadow-[0_0_40px_-8px_rgba(139,92,246,0.45)]">
+        <div className="animate-fade-up mx-auto my-12 flex max-w-lg flex-col items-center rounded-3xl border border-[#5e3822]/40 bg-[#120d0a]/85 px-6 py-16 text-center backdrop-blur-md sm:my-20 sm:px-10">
+          <div className="relative mb-6 flex h-20 w-20 items-center justify-center rounded-2xl border border-sky-400/35 bg-[#0099ff]/12 text-sky-300 shadow-[0_0_40px_-8px_rgba(0,153,255,0.52)]">
             <svg
               className="h-9 w-9"
               viewBox="0 0 24 24"
@@ -81,7 +81,7 @@ const CollectionPage = () => {
           </p>
           <Link
             to="/"
-            className="mt-8 inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-violet-600 via-purple-600 to-indigo-600 px-6 py-3 text-sm font-semibold text-white shadow-[0_10px_28px_-8px_rgba(124,58,237,0.85)] ring-1 ring-white/15 transition-all duration-200 hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-300 active:scale-[0.96]"
+            className="mt-8 inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#0066ff] via-[#0099ff] to-[#00ccff] px-6 py-3 text-sm font-semibold text-white shadow-[0_10px_28px_-6px_rgba(0,153,255,0.9)] ring-1 ring-white/20 transition-all duration-200 hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-200 active:scale-[0.96]"
           >
             <svg
               className="h-4 w-4"
