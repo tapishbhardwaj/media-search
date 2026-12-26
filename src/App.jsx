@@ -7,18 +7,16 @@ import { ToastContainer } from 'react-toastify';
 
 const App = () => {
 
-  
-
   return (
-    <div className=" min-h-screen w-full bg-gray-950 text-white">
-
+    <div className="app-backdrop relative min-h-screen w-full overflow-x-clip text-[#f4f4f8]">
       <Navbar />
-    <Routes>
-      <Route path="/" element={<HomePage />} />
-      <Route path="/collections" element={<CollectionPage />} />
-    </Routes>
-
-   <ToastContainer />
+      <main className="relative z-10 w-full">
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/collections" element={<CollectionPage />} />
+        </Routes>
+      </main>
+      <ToastContainer />
     </div>
   )
 }
